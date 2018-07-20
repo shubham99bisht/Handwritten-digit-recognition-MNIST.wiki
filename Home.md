@@ -104,7 +104,6 @@ from keras import backend as K
 K.set_image_dim_ordering('th')
 ```
 
-
 ```python
 model = Sequential()
 model.add(Conv2D(32, (5, 5), input_shape=(1, 28, 28), activation='relu'))
