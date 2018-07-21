@@ -1,6 +1,8 @@
 
 # Handwritten Digit Recognition using Convolutional Neural Networks in Python with Keras
 
+**Note: This page is not complete. Will be updated soon! sorry for delay.**
+
 The “hello world” of object recognition for machine learning and deep learning is the MNIST dataset for handwritten digit recognition.
 
 In this post you will discover how to develop a deep learning model to achieve near state of the art performance on the MNIST handwritten digit recognition task in Python using the Keras deep learning library.
